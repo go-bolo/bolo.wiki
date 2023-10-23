@@ -1,5 +1,5 @@
 
-# Projeto
+# Bolo - Get Started
 
 Este documento descreve o setup, comandos e outras informações relevantes sobre o projeto.
 
