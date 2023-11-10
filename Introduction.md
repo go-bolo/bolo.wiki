@@ -1,1 +1,2 @@
-Welcome to the bolo wiki!
+    Prerequisites
+    Installation instructions (using the go get command)
